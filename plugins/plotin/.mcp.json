@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plotin": {
+      "type": "http",
+      "url": "https://api.plotin.io/mcp"
+    }
+  }
+}

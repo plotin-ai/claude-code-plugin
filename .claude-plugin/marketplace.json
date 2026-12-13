@@ -1,0 +1,14 @@
+{
+  "name": "plotin",
+  "owner": { "name": "Plotin", "url": "https://plotin.io" },
+  "metadata": { "description": "Plotin: make short AI videos from Claude Code." },
+  "plugins": [
+    {
+      "name": "plotin",
+      "source": "./plugins/plotin",
+      "description": "Plan and make short product videos, ads and mini-drama series with Plotin, right from Claude Code.",
+      "category": "productivity",
+      "homepage": "https://plotin.io/ui/settings#mcp"
+    }
+  ]
+}

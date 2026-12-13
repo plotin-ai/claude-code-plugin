@@ -1,0 +1,8 @@
+{
+  "name": "plotin",
+  "version": "1.1.0",
+  "description": "Plan and make short product videos, ads and vertical mini-drama series with Plotin, right from Claude Code. Signs in with your Plotin account; drafts and finals use your Plotin credit and always show the price first.",
+  "author": { "name": "Plotin", "url": "https://plotin.io" },
+  "homepage": "https://plotin.io/ui/settings#mcp",
+  "keywords": ["video", "ai video", "product video", "ads", "mcp", "series", "short drama"]
+}
